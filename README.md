@@ -1,2 +1,4 @@
-# PGCA-Platform
-PGCA Platform is a software platform for the spatiotemporal reconstruction of chlorophyll-a fields in large shallow lakes. This repository provides the standalone Windows executable and reference datasets used in the study.
+# PGCA Platform
+PGCA Platform is a standalone Windows application designed for the spatiotemporal reconstruction of chlorophyll-a distributions in large shallow lakes. It aims to bridge the temporal gaps between successive satellite observations and provide a more continuous representation of chlorophyll-a dynamics.
+The platform integrates satellite-derived chlorophyll-a observations and hydrodynamic information within a graphical user interface. Users can import input datasets, configure model parameters, customize temporal intervals, and perform reconstruction tasks without requiring programming experience.
+PGCA Platform provides a practical tool for investigating short-term variations in chlorophyll-a concentrations and their spatial distribution patterns. It can support lake water quality monitoring, aquatic ecosystem research, and the analysis of environmental dynamics at finer temporal resolutions.
